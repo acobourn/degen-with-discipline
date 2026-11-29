@@ -1,5 +1,30 @@
 {
-  "open": [],
+  "open": [
+    {
+      "id": "soccer_japan_j_league-f7632c77b259388080dddd4000da2dd9-h2h-Mito HollyHock",
+      "gameId": "soccer_japan_j_league-f7632c77b259388080dddd4000da2dd9-h2h",
+      "oddsSportKey": "soccer_japan_j_league",
+      "sport": "SOC",
+      "league": "J-League",
+      "market": "h2h",
+      "matchup": "V-Varen Nagasaki vs Mito HollyHock",
+      "homeTeam": "Mito HollyHock",
+      "awayTeam": "V-Varen Nagasaki",
+      "pick": "Mito HollyHock ML",
+      "outcomeName": "Mito HollyHock",
+      "point": null,
+      "americanOdds": 155,
+      "decimalOdds": 2.55,
+      "evPct": 0.03008440794629741,
+      "fairProb": 0.40395466978286176,
+      "closingFairProb": 0.40395466978286176,
+      "grade": "B-",
+      "isLock": true,
+      "stake": 0.2,
+      "flaggedAt": "2026-11-29T03:35:13.206Z",
+      "commenceTime": "2026-11-29T05:00:00Z"
+    }
+  ],
   "settled": [
     {
       "id": "soccer_brazil_serie_b-2c110db07c16037230cdbfb1bb6ccf72-h2h-Criciuma",
@@ -672,6 +697,7 @@
     "baseball_mlb-f367b112dcb4fea1a4ff67e49ee1f0cd-totals-Under",
     "soccer_brazil_campeonato-61d9f8c88fe17a59b75af74b21f7e8c8-h2h-Draw",
     "baseball_mlb-b9398adf1faaf0c53a1212c75565dff6-totals-Over",
-    "soccer_brazil_serie_b-2c110db07c16037230cdbfb1bb6ccf72-h2h-Criciuma"
+    "soccer_brazil_serie_b-2c110db07c16037230cdbfb1bb6ccf72-h2h-Criciuma",
+    "soccer_japan_j_league-f7632c77b259388080dddd4000da2dd9-h2h-Mito HollyHock"
   ]
 }
