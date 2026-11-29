@@ -1,5 +1,6 @@
 {
-  "open": [
+  "open": [],
+  "settled": [
     {
       "id": "soccer_japan_j_league-f7632c77b259388080dddd4000da2dd9-h2h-Mito HollyHock",
       "gameId": "soccer_japan_j_league-f7632c77b259388080dddd4000da2dd9-h2h",
@@ -22,10 +23,12 @@
       "isLock": true,
       "stake": 0.2,
       "flaggedAt": "2026-11-29T03:35:13.206Z",
-      "commenceTime": "2026-11-29T05:00:00Z"
-    }
-  ],
-  "settled": [
+      "commenceTime": "2026-11-29T05:00:00Z",
+      "result": "W",
+      "profit": 0.31,
+      "clvEdge": 0.011797807037763675,
+      "settledAt": "2026-11-29T21:38:52.550Z"
+    },
     {
       "id": "soccer_brazil_serie_b-2c110db07c16037230cdbfb1bb6ccf72-h2h-Criciuma",
       "gameId": "soccer_brazil_serie_b-2c110db07c16037230cdbfb1bb6ccf72-h2h",

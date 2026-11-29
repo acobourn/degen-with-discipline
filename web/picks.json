@@ -1,60 +1,28 @@
 {
-  "lastUpdated": "9:35 PM CT",
-  "edgesScanned": 87,
-  "bankroll": 91.83,
-  "lock": {
-    "id": "soccer_japan_j_league-f7632c77b259388080dddd4000da2dd9-h2h-Mito HollyHock",
-    "sport": "SOC",
-    "sportLabel": "Soccer",
-    "league": "J-League",
-    "context": "V-Varen Nagasaki @ Mito HollyHock · 11:00 PM CT",
-    "matchup": "V-Varen Nagasaki vs Mito HollyHock",
-    "pick": "Mito HollyHock ML",
-    "betType": "Moneyline",
-    "odds": "+155",
-    "openOdds": "+155",
-    "payoutNote": "$100 → $255",
-    "confidence": 68,
-    "grade": "B-",
-    "takeShort": "Small edge, real edge. Mito HollyHock ML is priced wrong and we noticed.",
-    "takeLong": "The sharp market gives this a real 40% shot to win, but FanDuel is only paying like 39% — a +3.0% edge in your favor. Team form backs the lean, and the sharper books agree, so this isn't a hunch, it's a mispriced line. Bet the math.",
-    "dataPoints": 21,
-    "factors": [
-      {
-        "label": "Team form",
-        "weight": 50,
-        "note": "api-football"
-      }
-    ],
-    "evPct": 0.03008440794629741,
-    "fairProb": 0.40395466978286176,
-    "impliedProb": 0.3921568627450981,
-    "bestBook": "FanDuel",
-    "kellyStake": 0.2,
-    "sharp": false,
-    "commenceTime": "2026-11-29T05:00:00Z",
-    "isLock": true
-  },
+  "lastUpdated": "3:38 PM CT",
+  "edgesScanned": 30,
+  "bankroll": 92.14,
+  "lock": null,
   "picks": [],
   "special": null,
   "record": {
-    "lockStreak": 0,
+    "lockStreak": 1,
     "last10": "1-9",
-    "record": "3-13",
-    "settledCount": 23,
-    "profit": -8.17,
+    "record": "4-13",
+    "settledCount": 24,
+    "profit": -7.86,
     "avgClvPct": 0.9
   },
   "gradeRecords": {
+    "B-": {
+      "win": 33,
+      "sample": "L3",
+      "roi": "-0.4u"
+    },
     "B+": {
       "win": 0,
       "sample": "L2",
       "roi": "-1.5u"
-    },
-    "B-": {
-      "win": 0,
-      "sample": "L2",
-      "roi": "-0.7u"
     },
     "B": {
       "win": 33,
@@ -68,14 +36,20 @@
     }
   },
   "clvSummary": {
-    "lockStreak": 0,
+    "lockStreak": 1,
     "last10": "1-9",
-    "record": "3-13",
-    "settledCount": 23,
-    "profit": -8.17,
+    "record": "4-13",
+    "settledCount": 24,
+    "profit": -7.86,
     "avgClvPct": 0.9
   },
   "attribution": [
+    {
+      "seg": "J-League",
+      "record": "1-0",
+      "avgClvPct": 1.2,
+      "profit": 0.31
+    },
     {
       "seg": "Brazil Série B",
       "record": "0-0",
